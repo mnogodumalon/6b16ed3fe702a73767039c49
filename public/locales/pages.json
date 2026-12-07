@@ -1,0 +1,42 @@
+{
+  "pages": {
+    "en": {
+      "Ab 14 mit eigener E-Mail": "From 14 with own email",
+      "Alle Startpässe liegen vor.": "All start passes received.",
+      "Alles vollständig": "All complete",
+      "Alter": "Age",
+      "Am Lauftag erfasst": "Recorded on race day",
+      "Am Lauftag nachfragen": "Ask on race day",
+      "Angemeldete Kinder": "Registered children",
+      "E-Mail ohne Haken": "Email not ticked",
+      "Eltern": "Parents",
+      "Filter zurücksetzen": "Reset filter",
+      "Foto fehlt": "Photo missing",
+      "Hinweis": "Note",
+      "Keine Kinder für diesen Filter.": "No children for this filter.",
+      "Keine gespeichert": "None saved",
+      "Kind": "Child",
+      "Kinder": "Children",
+      "Kinder pro Strecke": "Children per course",
+      "Nachmeldung": "Late registration",
+      "Nachmeldung vor Ort": "On-site late registration",
+      "Nachmeldungen vor Ort": "On-site late registrations",
+      "Nachtragen": "Add",
+      "Noch keine Anmeldungen — teile den Link zum Anmeldeformular.": "No registrations yet — share the link to the registration form.",
+      "Noch keine am Lauftag": "None yet on race day",
+      "Ohne Namen": "Unnamed",
+      "Ohne Startpass-Foto": "No start pass photo",
+      "Sobald Eltern ihre Kinder anmelden, siehst du hier alle Läufer, fehlende Startpässe und Nachmeldungen.": "As soon as parents register their children, you'll see all runners, missing start passes and late registrations here.",
+      "Startpass": "Start pass",
+      "Startpass fehlt": "Start pass missing",
+      "Startpass-Foto nachtragen": "Add start pass photo",
+      "Startunterlagen auch an Jugendliche": "Race packs also sent to teens",
+      "Strecke": "Course",
+      "fehlt": "missing",
+      "vorhanden": "on file",
+      "{0} angemeldet — beim Startpass fehlt noch {1}.": "{0} registered — {1} still missing a start pass.",
+      "{0} angemeldet, alle Startpässe liegen vor.": "{0} registered, all start passes received."
+    }
+  },
+  "v": 1
+}
